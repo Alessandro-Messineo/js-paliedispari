@@ -23,11 +23,11 @@ if (sceltaUtente !== "pari" && sceltaUtente !== "dispari") {
         console.log("Hai sbagliato ad inserire il numero, aggiorna la pagina");
     } else {
         // funzione per generare un numero random per il computer
-        function generaNumeroRandom() {
-            return Math.floor(Math.random() * 5) + 1;
+        function generaNumeroRandom(min, max) {
+            return Math.floor(Math.random() * (max - min + 1)) + min;
         }
 
-        const numeroComputer = generaNumeroRandom();
+        const numeroComputer = generaNumeroRandom(1,5);
         console.log("Numero computer: " + numeroComputer);
 
         // somma dei numeri
